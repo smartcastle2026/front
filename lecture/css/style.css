@@ -55,11 +55,14 @@ section,
 }
 
 #links-section a {
+  font-family: "Pacifico", cursive;
+  text-decoration: none;
   color: limegreen;
 }
 
 #links-section a:hover {
   color: green;
+  text-decoration: none;
 }
 
 button {
@@ -67,21 +70,30 @@ button {
   color: black;
   border: 1px solid rgb(6, 93, 181);
   border-radius: 5px;
-  margin-top: 10px;
-  /*внешний отступ сверху */
+  margin-top: 10px; /*внешний отступ сверху */
   /* margin-bottom: 5px;
   margin-left: 7px;
   margin-right: 6px; */
-  /* margin: 10px 50px 80px 60px; */
+  /* margin: 10px 50px 80px 60px; */ /* внешние отступы В П Н Л */
   padding: 5px 10px; /*внутренние отступы */
-  opacity: 0.5;
+  opacity: 0.9;
 }
 
 button:hover {
-  background-color: rgba(8, 57, 106, 0.877);
-  cursor: pointer;
+  background-color: rgba(8, 57, 106);
+  color: rgb(231, 231, 231);
+  cursor: pointer; /* тип курсора */
+  opacity: 1; /* прозрачность */
+  text-decoration: underline; /* подчеркивание */
+  text-transform: uppercase; /* регистр */
 }
 
 button:active {
-  background-color: rgba(3, 23, 43, 0.877);
+  background-color: rgba(3, 23, 43);
+  letter-spacing: 1px; /* интервал между буквами */
+  font-weight: 700; /* жирность */
+}
+
+#tags {
+  line-height: 1.2; /* высота строки */
 }
