@@ -4,3 +4,7 @@
 .text-justify {
   text-align: justify;
 }
+
+#carousel .carousel-caption {
+  top: 1.25rem;
+}
