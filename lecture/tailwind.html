@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+      @theme {
+        --color-primary: #1991d8;
+        --font-courier: "Courier New", Courier, monospace;
+      }
+      @layer components {
+        .button-custom {
+          @apply bg-red-500/95 hover:bg-yellow-300/100 active:bg-green-700 text-white hover:text-black active:text-white px-4 rounded-lg pt-1 ms-5 border-blue-600 border lowercase italic md:underline shadow-lg transition duration-500;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="bg-gray-300 text-black font-mono p-4">
+      <h1 class="text-3xl font-bold">Tailwind CSS!</h1>
+    </header>
+    <main>
+      <section class="bg-sky-200">
+        <h2 class="font-courier">Text Work</h2>
+        <p class="text-lg text-red-700">
+          Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+          Reprehenderit, ex!
+        </p>
+        <a
+          href="bootstrap.html"
+          class="bg-red-500/95 hover:bg-yellow-300/100 active:bg-green-700 text-white hover:text-black active:text-white px-4 rounded-lg pt-1 ms-5 border-blue-600 border lowercase italic md:underline shadow-lg transition duration-500"
+        >
+          Bootstrap
+        </a>
+        <a href="bootstrap.html" class="button-custom"> Bootstrap </a>
+        <a href="bootstrap.html" class="button-custom"> Bootstrap </a>
+      </section>
+
+      <section>
+        <h2>Cards Section</h2>
+        <div class="grid grid-cols-3 gap-1">
+          <div class="bg-gray-800 text-gray-200 rounded-lg p-4">Card 1</div>
+          <div class="bg-gray-800 text-primary rounded-lg p-4">Card 1</div>
+          <div class="bg-primary text-gray-200 rounded-lg p-4">Card 1</div>
+          <div class="bg-gray-800 text-gray-200 rounded-lg p-4">Card 1</div>
+          <div class="bg-gray-800 text-gray-200 rounded-lg p-4">Card 1</div>
+          <div class="bg-gray-800 text-gray-200 rounded-lg p-4">Card 1</div>
+        </div>
+      </section>
+    </main>
+
+    <footer>footer</footer>
+  </body>
+</html>
