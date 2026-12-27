@@ -1,4 +1,56 @@
 @charset "UTF-8";
+.btn-primary {
+  background-color: rgb(6, 93, 181);
+}
+
+.btn-secondary {
+  background-color: rgb(115, 115, 115);
+}
+
+.btn-success {
+  background-color: rgb(19, 203, 50);
+}
+
+.btn-danger {
+  background-color: rgb(228, 86, 86);
+}
+
+.p-0 {
+  padding: 0px;
+}
+
+.p-1 {
+  padding: 8px;
+}
+
+.p-2 {
+  padding: 16px;
+}
+
+.p-3 {
+  padding: 24px;
+}
+
+.p-4 {
+  padding: 32px;
+}
+
+.p-5 {
+  padding: 40px;
+}
+
+.p-6 {
+  padding: 48px;
+}
+
+.p-7 {
+  padding: 56px;
+}
+
+.p-8 {
+  padding: 64px;
+}
+
 img {
   height: 15px;
   width: 15px;
