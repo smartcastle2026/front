@@ -106,11 +106,11 @@ section,
   margin-top: 10px; /*внешний отступ сверху */
   padding: 5px 10px; /*внутренние отступы */
   cursor: pointer; /* тип курсора */
-  /* transition: all 1s cubic-bezier(0.2, 1.49, 0.74, -0.52) 0.5s; */
-  transition:
+  transition: all 1s cubic-bezier(0.2, 1.49, 0.74, -0.52);
+  /* transition:
     background-color 1s ease 500ms,
     padding 0.5s ease,
-    border-radius 1.5s ease-in-out;
+    border-radius 1.5s ease-in-out; */
   /* transition-property: background-color, padding; */
   /* transition-duration: 2s; */
   /* transition-timing-function: ease-in-out; */
@@ -122,6 +122,9 @@ section,
   /* transition: all 0.3s; */
   padding: 5px 30px;
   border-radius: 5px;
+  /* transform: translateY(-10px); */
+  transform: translateY(-10px) translateX(50px) rotate(30deg) scale(1.75);
+  transform-origin: bottom left;
 }
 
 #animate button:active {
